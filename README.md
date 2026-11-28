@@ -1,6 +1,7 @@
 # Seoul First Step × Konbini Korea
 
 **Homepage & Live Web App:** https://dhtjr1236-eng.github.io/jp.github.io/
+![Uploading image.png…]()
 
 [English](#english) · [한국어](#한국어) · [日本語](#日本語)
 
