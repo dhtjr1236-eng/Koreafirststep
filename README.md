@@ -2,6 +2,8 @@
 
 **Homepage & Live Web App:** https://dhtjr1236-eng.github.io/jp.github.io/
 
+![Seoul First Step — ソウルで、はじめての一歩](assets/seoul-first-step-readme-banner.png)
+
 [English](#english) · [한국어](#한국어) · [日本語](#日本語)
 
 ## English
