@@ -8,7 +8,7 @@
 
 ## English
 
-A bilingual (**JA / KO**) travel companion platform helping Japanese travelers explore Seoul solo with confidence. **Seoul First Step** guides local Seoul experiences (Korean BBQ, PC bangs, jjimjilbangs, fish markets) on the web, and provides direct access to **Konbini Korea**, a dedicated Android AI scanner for Korean convenience stores.
+A bilingual (**JA / KO**) travel companion platform helping Japanese travelers explore Seoul solo with confidence. **korea First Step** guides local Seoul experiences (Korean BBQ, PC bangs, jjimjilbangs, fish markets) on the web, and provides direct access to **Konbini Korea**, a dedicated Android AI scanner for Korean convenience stores.
 
 ### Key Features
 - **korea First Step (Web · iOS / Android / PC):** Curated local guides, full-screen Korean request cards, AI situational recommendations, and optional JA/KO companion matching.
@@ -19,7 +19,7 @@ A bilingual (**JA / KO**) travel companion platform helping Japanese travelers e
 
 ## 한국어
 
-방한 일본인 여행자가 서울 로컬 문화를 혼자서도 부담 없이 즐길 수 있도록 돕는 한·일(**JA / KO**) 이중 언어 여행 플랫폼입니다. **Seoul First Step** 웹앱으로 고깃집·PC방·찜질방·수산시장 등 로컬 체험 전반을 안내하고, 여행 중 매일 들르는 편의점은 전용 Android AI 스캐너 앱인 **Konbini Korea**로 바로 연결합니다.
+방한 일본인 여행자가 서울 로컬 문화를 혼자서도 부담 없이 즐길 수 있도록 돕는 한·일(**JA / KO**) 이중 언어 여행 플랫폼입니다. **korea First Step** 웹앱으로 고깃집·PC방·찜질방·수산시장 등 로컬 체험 전반을 안내하고, 여행 중 매일 들르는 편의점은 전용 Android AI 스캐너 앱인 **Konbini Korea**로 바로 연결합니다.
 
 ### 주요 기능
 - **korea First Step (웹앱 · iOS / Android / PC):** 서울 로컬 체험 가이드, 현장 제시용 한국어 요청 카드, AI 상황별 추천, 선택적 한·일 동행 매칭·합의
@@ -30,7 +30,7 @@ A bilingual (**JA / KO**) travel companion platform helping Japanese travelers e
 
 ## 日本語
 
-訪韓日本人旅行者がソウルのローカル文化をひとりでも安心して楽しめるように設計された日韓バイリンガル（**JA / KO**）旅行プラットフォームです。**Seoul First Step**（Webアプリ）で焼肉・PCバン・チムジルバン・水産市場などのローカル体験を案内し、毎日立ち寄る韓国コンビニは専用Android AIスキャナー **Konbini Korea** へシームレスに連携します。
+訪韓日本人旅行者がソウルのローカル文化をひとりでも安心して楽しめるように設計された日韓バイリンガル（**JA / KO**）旅行プラットフォームです。**korea First Step**（Webアプリ）で焼肉・PCバン・チムジルバン・水産市場などのローカル体験を案内し、毎日立ち寄る韓国コンビニは専用Android AIスキャナー **Konbini Korea** へシームレスに連携します。
 
 ### 主な機能
 - **korea First Step（Web · iOS / Android / PC）：** ローカル体験ガイド、店頭で見せられる韓国語リクエストカード、AIシチュエーション別おすすめ、任意の同行マッチング・条件合意
