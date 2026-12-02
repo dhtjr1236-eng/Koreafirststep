@@ -1,6 +1,6 @@
 # Seoul First Step × Konbini Korea
 
-**Homepage & Live Web App:** https://dhtjr1236-eng.github.io/jp.github.io/
+**Homepage & Live Web App:** https://dhtjr1236-eng.github.io/seoulfirststep/
 
 ![Seoul First Step — ソウルで、はじめての一歩](assets/seoul-first-step-readme-banner.png)
 
@@ -15,7 +15,7 @@ A bilingual (**JA / KO**) travel companion platform helping Japanese travelers e
 - **Konbini Korea (Android App):** 3-stage scan (880 barcode · on-device Korean ingredient OCR · Gemini Vision), Japanese snack taste comparisons, Shin Ramyun spice scale, allergy & Japan meat-quarantine alerts, 1+1 / 2+1 & per-store ₩15,000 tax-free cart, Korean clerk phrase cards (TTS), and a no-login stamp book.
 
 ### Live Demo & Download
-- Open https://dhtjr1236-eng.github.io/jp.github.io/ to try **Seoul First Step** directly in your browser and download **Konbini Korea (Android APK)** right from the homepage.
+- Open https://dhtjr1236-eng.github.io/seoulfirststep/ to try **Seoul First Step** directly in your browser and download **Konbini Korea (Android APK)** right from the homepage.
 
 ## 한국어
 
@@ -26,7 +26,7 @@ A bilingual (**JA / KO**) travel companion platform helping Japanese travelers e
 - **Konbini Korea (Android 앱):** 3단계 하이브리드 스캔(한국 880 바코드 · 온디바이스 한국어 성분표 OCR · Gemini Vision), 일본 간식 맛 비유 및 신라면 기준 매운맛 척도, 알레르기·교차오염·일본 육류 검역 주의 안내, 1+1/2+1 및 매장별 ₩15,000 면세 장바구니, 점원 회화 카드(음성 지원), 로그인 없는 스탬프북
 
 ### 체험 및 다운로드
-- https://dhtjr1236-eng.github.io/jp.github.io/ 에서 **Seoul First Step** 웹앱을 바로 체험하고, **Konbini Korea (Android APK)** 도 홈페이지 내에서 직접 다운로드할 수 있습니다.
+- https://dhtjr1236-eng.github.io/seoulfirststep/ 에서 **Seoul First Step** 웹앱을 바로 체험하고, **Konbini Korea (Android APK)** 도 홈페이지 내에서 직접 다운로드할 수 있습니다.
 
 ## 日本語
 
@@ -37,4 +37,4 @@ A bilingual (**JA / KO**) travel companion platform helping Japanese travelers e
 - **Konbini Korea（Androidアプリ）：** 3段階ハイブリッドスキャン（880バーコード・端末内韓国語成分表OCR・Gemini Vision）、日本のお菓子との味比較＆辛ラーメン基準の辛さ尺度、アレルギー・交差汚染・日本肉類検疫の注意案内、1+1/2+1＆店舗別₩15,000免税カート、店員向け韓国語フレーズカード（音声対応）、ログイン不要のスタンプ帳
 
 ### 体験・ダウンロード
-- https://dhtjr1236-eng.github.io/jp.github.io/ 上で **Seoul First Step** をそのまま体験でき、**Konbini Korea（Android APK）** もホームページ内から直接ダウンロードできます。
+- https://dhtjr1236-eng.github.io/seoulfirststep/ 上で **Seoul First Step** をそのまま体験でき、**Konbini Korea（Android APK）** もホームページ内から直接ダウンロードできます。
